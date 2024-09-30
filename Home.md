@@ -45,15 +45,3 @@ O objetivo do SIGE é facilitar a administração escolar, permitindo que educad
 - **Falta de Transparência**: Garante a segurança e a privacidade dos dados.
 
 </details>
-
-## Observações
-
-<details>
-<summary>Ver Observações</summary>
-
-- **Personalização**: É possível personalizar o sistema de acordo com as necessidades específicas de cada escola.
-- **Integração**: Pode ser integrado com outros sistemas, como ERP e sistemas de pagamento.
-- **Escalabilidade**: O sistema é escalável, podendo atender a escolas de diferentes portes.
-
-</details>
-
