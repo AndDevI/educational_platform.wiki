@@ -1,0 +1,1 @@
+* [Introdução](https://github.com/AndDevI/educational_platform/wiki/Docs#plataforma-educacional)
