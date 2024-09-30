@@ -6,7 +6,7 @@ O Sistema Integrado de Gestão Escolar (SIGE) é uma solução tecnológica inov
 
 ## Objetivo
 
-O objetivo do SIGE é facilitar a administração escolar, permitindo que educadores e gestores se concentrem no que realmente importa: a formação e o desenvolvimento dos alunos.
+O objetivo é facilitar a administração escolar, permitindo que educadores e gestores se concentrem no que realmente importa: a formação e o desenvolvimento dos alunos.
 
 ## Funcionalidades Principais
 
