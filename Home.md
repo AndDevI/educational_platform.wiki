@@ -2,7 +2,7 @@
 
 ## Introdução
 
-O Sistema Integrado de Gestão Escolar (SIGE) é uma solução tecnológica inovadora, desenvolvida com o objetivo de otimizar a gestão das instituições de ensino, desde a educação infantil até o ensino superior. Ao automatizar processos, centralizar informações e integrar diferentes áreas da escola, o SIGE proporciona maior eficiência, agilidade e transparência nas operações, além de melhorar a qualidade do ensino e a experiência de todos os envolvidos no processo educacional.
+É uma solução tecnológica inovadora, desenvolvida com o objetivo de otimizar a gestão das instituições de ensino, desde a educação infantil até o ensino superior. Ao automatizar processos, centralizar informações e integrar diferentes áreas da escola, proporciona maior eficiência, agilidade e transparência nas operações, além de melhorar a qualidade do ensino e a experiência de todos os envolvidos no processo educacional.
 
 ## Objetivo
 
