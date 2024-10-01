@@ -6,6 +6,6 @@
 <br>
 
 * [Visão Geral](https://github.com/AndDevI/educational_platform/wiki#vis%C3%A3o-geral-do-projeto)
- * [Motivação](https://github.com/AndDevI/educational_platform/wiki#motiva%C3%A7%C3%A3o)
- * [Objetivos](https://github.com/AndDevI/educational_platform/wiki#objetivos)
- * [Escopo](https://github.com/AndDevI/educational_platform/wiki#escopo)
+  * [Motivação](https://github.com/AndDevI/educational_platform/wiki#motiva%C3%A7%C3%A3o)
+  * [Objetivos](https://github.com/AndDevI/educational_platform/wiki#objetivos)
+  * [Escopo](https://github.com/AndDevI/educational_platform/wiki#escopo)
