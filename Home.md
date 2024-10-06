@@ -90,10 +90,4 @@ Qualidade: Contribuir para a melhoria da qualidade do ensino, oferecendo recurso
 <br>
 
 <details>
-<summary>Ver Excluído</summary>
 
-- **Desenvolvimento de materiais didáticos:** A plataforma fornecerá ferramentas para a criação de materiais, mas o conteúdo em si será de responsabilidade dos professores.
-- **Integração com sistemas de terceiros:** A plataforma poderá ser integrada com outros sistemas, mas essa integração não está incluída no escopo inicial.
-- **Suporte técnico especializado:** O suporte técnico básico estará incluso, mas o suporte especializado poderá ser contratado como um serviço adicional.
-
-</details>
